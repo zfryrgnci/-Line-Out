@@ -2,6 +2,8 @@
 
 **One-line drawing puzzler — cover every square without lifting your finger.**
 
+**▶️ [Play it live in your browser](https://zfryrgnci.github.io/-Line-Out/)** — a fully playable one-line drawing puzzler built with pure HTML5 Canvas. Works on desktop and mobile.
+
 ---
 
 ## About
